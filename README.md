@@ -15,7 +15,7 @@ Static site, no dependencies. Edit, then run `node build.mjs`.
 - `preview/`: the same pages in one file, for private review.
 
 - `src/assets/flow.js`: icon scenes in outlines, on the AI agents card and in the company video.
-- `src/dark.mjs`, `src/assets/dark.css`: the dark theme. The build makes it from `style.css` and adds it to the end of the built `style.css`; `dark.css` holds the exceptions. The visitor's browser theme decides which one is used.
+- `src/dark.mjs`, `src/assets/dark.css`: the dark theme. The build makes it from `style.css` and adds it to the end of the built `style.css`; `dark.css` holds the exceptions. The visitor's browser theme decides which one is used, until they press the button in the header.
 - `src/assets/stars.js`: the night sky on the home page.
 - `tools/film.mjs`: makes the company video (about 5 minutes). `node tools/film.mjs` draws it again after a change; `node tools/film.mjs stills a1 b2` draws single pictures.
 - `tools/film-scenes.js` (the scenes), `tools/film-kit.js` (drawing helpers), `tools/film.html` (the page that draws them), `tools/world.json` (the globe).

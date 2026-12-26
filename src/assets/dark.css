@@ -19,3 +19,4 @@ header.on,.pbar.on{background:#0b1110e0;box-shadow:0 1px 0 #ffffff14}header.open
 #welcome{background:linear-gradient(#0b1110 30%,#0f1c1d 74%,#14292c)}
 .hero{background:linear-gradient(#080d0d,#0b1415 34%,#112426 58%,#0d1a1b)}.view{-webkit-mask-image:linear-gradient(#000 95%,#0000);mask-image:linear-gradient(#000 95%,#0000)}.hero .btn.a{background:#fff;color:#14332a}.hero .btn.a:hover{background:#d9f0e0}.hero .btn.ghost{background:#16211ee6;box-shadow:inset 0 0 0 1px #ffffff24}
 .ghost{box-shadow:inset 0 0 0 1px #ffffff24}
+.sky{display:block}.mode .to-dark{display:none}.mode .to-light{display:block}.mode:hover{background:#ffffff14}

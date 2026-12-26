@@ -1,5 +1,5 @@
 // The dark theme. It is made from style.css: every colour gets a dark counterpart, in the same order and with the same selectors, so a new rule in
-// style.css is covered as well. src/assets/dark.css adds what needs its own decision. The browser's or the computer's theme decides which one is used.
+// style.css is covered as well. src/assets/dark.css adds what needs its own decision. The browser's theme decides whether the file is used, until the visitor chooses with the button in the header.
 const SKIP = /\.(marks|m\d|cols|logos|ramp|light|line\b|lab|only-mark)|#(stage|rooms|film|tower|shapes|packs|days)|:root|\.sw |\.arts|\.unit\b/, PROPS = /^(background(-color|-image)?|color|border(-(top|bottom|left|right|color))?|box-shadow|fill|stroke|outline(-color)?)$/;
 const hex = h => { h = h.slice(1); if (h.length < 5) h = [...h].map(c => c + c).join(''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255).concat(h.length > 6 ? parseInt(h.slice(6), 16) / 255 : 1) };
 const hsl = ([r, g, b]) => { const M = Math.max(r, g, b), m = Math.min(r, g, b), l = (M + m) / 2, d = M - m; return [d ? (M == r ? ((g - b) / d + 6) % 6 : M == g ? (b - r) / d + 2 : (r - g) / d + 4) * 60 : 160, d ? d / (1 - Math.abs(2 * l - 1)) : 0, l] };
@@ -16,4 +16,4 @@ export const dark = (css, extra) => { css = css.replace(/\/\*[\s\S]*?\*\//g, '')
       if (head[0] == '@') { const inner = block(); if (/^@media/.test(head) && !/print|reduced-motion/.test(head) && inner) o += `${head}{${inner}}\n`; continue }
       const e = css.indexOf('}', i), body = css.slice(i, e); i = e + 1; if (SKIP.test(head)) continue;
       const d = body.split(/;(?![^(]*\))/).map(x => x.trim()).filter(Boolean).map(x => { const k = x.indexOf(':'); return [x.slice(0, k).trim(), x.slice(k + 1).trim()] }).filter(([p]) => PROPS.test(p)).map(([p, v]) => `${p}:${change(p, v)}`); if (d.length) o += `${head}{${d.join(';')}}` } return o };
-  return `\n/* Dark theme, made by src/dark.mjs */\n@media screen and (prefers-color-scheme:dark){\n${block()}\n${extra}\n}\n` };
+  return `/* Dark theme, made by src/dark.mjs */\n${block()}\n${extra}\n` };

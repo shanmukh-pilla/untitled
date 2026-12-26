@@ -19,3 +19,6 @@ export const names = Object.keys(set).filter(k => !['talk', 'check'].includes(k)
 
 // the bare drawings, for the canvas on the home page: path, dot x, dot y
 export const shapes = k => Object.fromEntries(k.map(x => [x, set[x]]));
+
+/* the button that changes between the light and the dark theme: it shows where a press leads */
+export const mode = '<button class="mode" type="button"><svg class="to-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg><svg class="to-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.800v2M12 19.200v2M2.800 12h2M19.200 12h2M5.500 5.500l1.400 1.400M17.100 17.100l1.400 1.400M5.500 18.500l1.400-1.400M17.100 6.900l1.400-1.400"/></svg></button>';

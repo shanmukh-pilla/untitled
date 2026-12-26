@@ -1,4 +1,4 @@
-import { icon, names, shapes } from './icons.mjs';
+import { icon, names, shapes, mode } from './icons.mjs';
 import { LOGO, VIEW, sketch, homeMark, vizag } from './art.mjs';
 import { name, tagline, motto, email, linkedin, place, homecanvas, clients } from '../site.config.mjs';
 // L(page, section) writes a link that works in the real site and in the one-page preview.
@@ -67,7 +67,7 @@ const playIcon = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.500v
 const lineMark = `<svg class="linemark" viewBox="1 1 94 96" aria-hidden="true"><defs><linearGradient id="brandline" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1f6f96"/><stop offset=".55" stop-color="#3c9a60"/><stop offset="1" stop-color="#8fd3a4"/></linearGradient></defs><path d="${LOGO}" pathLength="1" fill="url(#brandline)" fill-opacity=".14" stroke="url(#brandline)" stroke-width="4.500" stroke-linejoin="round"/></svg>`;
 const mark = k => k == 'homecanvas' ? homeMark : icon('tablet', 'pmark');
 // the bar on product and tool pages: our mark, the product, its own sections, one button
-const pbar = (k, m, links, btn) => { const l = links.map(x => `<a href="${L(x[2] || k, x[0])}">${x[1]}</a>`).join(''); return `<div class="pbar"><div class="bar"><a class="logo co" href="${L('home')}" aria-label="${name} home"><svg aria-hidden="true"><use href="#gmark"/></svg></a><a class="plogo" href="${L(k)}">${m}<b>${nameOf[k]}</b></a><nav aria-label="${nameOf[k]}">${l}</nav>${btn}<details class="here"><summary aria-label="Sections on this page"><svg viewBox="0 0 26 18"><path d="M1 2h24M1 9h24M1 16h24" stroke="currentColor" stroke-width="2.500"/></svg></summary><div>${l}</div></details></div></div>`; };
+const pbar = (k, m, links, btn) => { const l = links.map(x => `<a href="${L(x[2] || k, x[0])}">${x[1]}</a>`).join(''); return `<div class="pbar"><div class="bar"><a class="logo co" href="${L('home')}" aria-label="${name} home"><svg aria-hidden="true"><use href="#gmark"/></svg></a><a class="plogo" href="${L(k)}">${m}<b>${nameOf[k]}</b></a><nav aria-label="${nameOf[k]}">${l}</nav>${mode}${btn}<details class="here"><summary aria-label="Sections on this page"><svg viewBox="0 0 26 18"><path d="M1 2h24M1 9h24M1 16h24" stroke="currentColor" stroke-width="2.500"/></svg></summary><div>${l}</div></details></div></div>`; };
 const nameOf = Object.fromEntries([...products, ...tools].map(x => [x[0], x[1]]));
 
 // how our agents work, as moving icons
