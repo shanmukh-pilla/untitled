@@ -8,16 +8,17 @@ Static site, no dependencies. Edit, then run `node build.mjs`.
 - `src/assets/style.css`: design tokens at the top, then components.
 - `src/art.mjs`: the logo and its construction drawing, the HomeCanvas logo and the Vizag line drawing.
 - `src/assets/logo/`: the logo as transparent SVG files, and all of them in one zip.
-- `src/assets/site.js`: menus, the opening, the story and the guide ("How can we help?"). The story and guide words are in `src/pages.mjs`.
-- `src/assets/lines.js`: the animated outline drawings (apartment, building, logo) used on product pages, closing blocks and in the opening.
+- `src/assets/site.js`: menus, the city on the home page, the story and the guide ("How can we help?"). The story and guide words are in `src/pages.mjs`.
+- `src/assets/lines.js`: the animated outline drawings (apartment, building, logo) used on product pages and closing blocks.
 - `src/assets/demo.js`, `calc.js`: the HomeCanvas live demo and the free tools.
 - `docs/`: the built site. GitHub Pages serves this folder.
 - `preview/`: the same pages in one file, for private review.
 
 - `src/assets/flow.js`: icon scenes in outlines, on the AI agents card and in the company video.
-- `tools/film.html`, `tools/film.mjs`: the company video. `node tools/film.mjs` draws it again after a change.
+- `tools/film.mjs`: makes the company video (about 5 minutes). `node tools/film.mjs` draws it again after a change; `node tools/film.mjs stills a1 b2` draws single pictures.
+- `tools/film-scenes.js` (the scenes), `tools/film-kit.js` (drawing helpers), `tools/film.html` (the page that draws them), `tools/world.json` (the globe).
+- `tools/story.txt`: the narration, one sentence per line. `tools/voice.py` records it.
 - `src/assets/vizag.js`: the 3D city on the home page, Visakhapatnam (three.js). Its map is in `vizag-1.js` (ground, streets, main buildings) and `vizag-2.js` (the other buildings), made by `tools/vizag.py` from Overture Maps and OpenStreetMap data and public elevation tiles. The data licence requires a credit: it is on the About page and linked from the footer of every page. Most building heights are estimated.
-- `tools/town.js`: the 3D town in the company video.
 
 ## Guided presentation
 The text of each page is in `src/tour.mjs`. After a change, run `python tools/tour.py <folder with the Kokoro voice model>` to record the changed clips, then `node build.mjs`.
