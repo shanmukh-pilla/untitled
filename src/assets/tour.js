@@ -28,7 +28,7 @@ voice.onended = () => { if (greeting) { wait = setTimeout(() => { wait = 0; away
 voice.onerror = () => { if (on) { say.textContent = data.steps[n].say; wait = setTimeout(() => { n + 1 < data.steps.length ? load(n + 1) : finish() }, 6000) } };
 const begin = first => { on = true; keep(true); bar.hidden = false; document.body.classList.add('touring'); requestAnimationFrame(loop); if (first) { scrollTo(0, 0); greet() } else load(0) };
 const stop = () => { on = false; if (greeting) away(); music.pause(); level = 0; keep(false); clearTimeout(wait); wait = 0; moving++; voice.pause(); light(null); bar.hidden = true; document.body.classList.remove('touring') };
-start.onclick = () => { window.closeCity?.(); begin(true); play.focus({ preventScroll: true }) };
+start.onclick = () => { begin(true); play.focus({ preventScroll: true }) };
 play.onclick = () => { if (wait) { clearTimeout(wait); wait = 0; keep(false); return face() } if (bar.classList.contains('end')) return location.href = data.next[0]; if (voice.ended && greeting) { away(); return load(0) } if (voice.ended) return n + 1 < data.steps.length ? load(n + 1) : finish(); voice.paused ? (free = false, keep(true), talk()) : (keep(false), voice.pause()) };
 bar.querySelector('.back').onclick = () => load(bar.classList.contains('end') ? n : Math.max(0, n - 1)); bar.querySelector('.on').onclick = () => { if (bar.classList.contains('end')) return location.href = data.next[0]; if (greeting) { away(); return load(0) } n + 1 < data.steps.length ? load(n + 1) : (voice.pause(), finish()) };
 bar.querySelector('.off').onclick = () => { stop(); start.focus({ preventScroll: true }) };

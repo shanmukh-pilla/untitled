@@ -1,1 +1,560 @@
-[["Every business runs on conversations.", 2.411, [0.02]], ["Calls. Emails. Quotes. Documents.", 2.197, [0.02]], ["Most of this work is still handled by hand.", 2.539, [0.04]], ["Requests wait. Decisions slow down. And good people spend their day on repetition.", 5.12, [0.02, 1.16, 2.86]], ["We see it differently.", 1.48, [0.04]], ["We believe AI belongs at the centre of the business, with people in control of every decision that matters.", 5.995, [0.02, 3.08]], ["That is why we are building Untitled, an AI-native product company.", 4.18, [0.02, 2.32]], ["Products. Solutions. And tools.", 2.112, [0.04]], ["HomeCanvas turns a floor plan into an interactive 3D home.", 3.669, [0.04]], ["Change the floors. Change the walls. Step inside, before it is built.", 4.2, [0.04, 2.24]], ["Sales tablet is our next product. It will present every apartment, its finishes and its availability, on one screen.", 6.997, [0.02, 2.54]], ["Our AI agents receive each request, prepare the response, and ask for your approval.", 4.565, [0.04, 2.26]], ["Then the reply is sent, the follow-up is set, and the records are updated.", 4.139, [0.02, 1.52]], ["Six solutions bring AI into customer communication, operations, property and growth.", 5.36, [0.04, 3.38]], ["Free planning tools answer everyday questions, directly in the browser.", 4.268, [0.04, 2.94]], ["We build for real estate, property management, field services, advisory firms and retail.", 5.568, [0.04, 1.58, 2.82]], ["A call after hours becomes a confirmed visit.", 2.795, [0.04]], ["A floor plan becomes a home that buyers can walk through.", 2.92, [0.04]], ["Our ambition is long term. To give every business, of any size, the capability that only the largest have today.", 6.805, [0.04, 2.22]], ["We are starting in Visakhapatnam, and building for the world.", 3.264, [0.04, 1.98]], ["Untitled.", 1.16, [0.04]]]
+[
+[
+"a1",
+1.6,
+"It all started at a single point on the map.",
+2.64
+],
+[
+"a2",
+1.1,
+"This is Visakhapatnam.",
+1.78
+],
+[
+"a3",
+0.5,
+"The people who live here call it Vizag.",
+2.19
+],
+[
+"a4",
+1.3,
+"It is a city between the hills and the sea, on the east coast of India.",
+3.92
+],
+[
+"a5",
+1.2,
+"It grew around its port, its shipyard and its steel plant,",
+3.27
+],
+[
+"a6",
+0.25,
+"and it learned to build things and send them out into the world.",
+3.03
+],
+[
+"a7",
+1.5,
+"This is where our story begins.",
+2.04
+],
+[
+"b1",
+1.6,
+"Every business runs on conversations.",
+2.51
+],
+[
+"b2",
+0.7,
+"A call.",
+0.94
+],
+[
+"b3",
+0.45,
+"An email.",
+1.2
+],
+[
+"b4",
+0.45,
+"A question about a price.",
+1.83
+],
+[
+"b5",
+0.45,
+"A plan that needs an answer.",
+1.88
+],
+[
+"b6",
+0.9,
+"Each one is a customer asking for something. And behind each one, there is work to do.",
+4.94
+],
+[
+"c1",
+1.3,
+"Most of that work is still done by hand.",
+2.53
+],
+[
+"c2",
+0.6,
+"Someone reads the message,",
+1.78
+],
+[
+"c3",
+0.3,
+"finds the file,",
+1.41
+],
+[
+"c4",
+0.3,
+"types the same details into a second system,",
+2.69
+],
+[
+"c5",
+0.3,
+"and remembers to follow up.",
+1.88
+],
+[
+"c6",
+1.1,
+"When the day gets busy, requests wait.",
+2.46
+],
+[
+"c7",
+0.5,
+"Quotes go out late.",
+1.59
+],
+[
+"c8",
+0.5,
+"And good people spend their time on repetition.",
+2.66
+],
+[
+"d1",
+1.4,
+"So we asked a simple question.",
+2.01
+],
+[
+"d2",
+0.7,
+"What if the work could move by itself, and people only had to decide?",
+4.1
+],
+[
+"d3",
+1.2,
+"That question became Untitled.",
+2.3
+],
+[
+"e1",
+1.5,
+"Untitled is an AI-native product company.",
+2.93
+],
+[
+"e2",
+0.8,
+"AI is not a feature we add at the end.",
+2.51
+],
+[
+"e3",
+0.5,
+"It is where every product begins.",
+2.17
+],
+[
+"f1",
+1.4,
+"Our vision is a business where AI sits at the centre of the work,",
+3.4
+],
+[
+"f2",
+0.3,
+"and people stay in control of every decision.",
+2.66
+],
+[
+"f3",
+1.4,
+"Our motto is short.",
+1.67
+],
+[
+"f4",
+0.6,
+"AI that moves your business forward.",
+2.25
+],
+[
+"f5",
+1.4,
+"And our ambition is long term.",
+2.17
+],
+[
+"f6",
+0.7,
+"To give every business, of any size,",
+2.27
+],
+[
+"f7",
+0.25,
+"the capability that only the largest organisations have today.",
+3.89
+],
+[
+"g1",
+1.5,
+"So, what do we build?",
+1.57
+],
+[
+"g2",
+0.9,
+"Our first product is HomeCanvas.",
+2.22
+],
+[
+"g3",
+0.6,
+"It turns a flat floor plan into a home you can walk through.",
+3.13
+],
+[
+"g4",
+0.8,
+"It reads the drawing, raises the walls and places the furniture.",
+3.66
+],
+[
+"g5",
+0.8,
+"A buyer can follow the daylight through the rooms,",
+2.51
+],
+[
+"g6",
+0.4,
+"change the floor, choose a wall colour,",
+2.14
+],
+[
+"g7",
+0.4,
+"and stand inside the home before it is built.",
+2.72
+],
+[
+"g8",
+0.8,
+"An early version is available today.",
+2.51
+],
+[
+"h1",
+1.4,
+"Next comes Sales tablet, which is now in planning.",
+3.03
+],
+[
+"h2",
+0.6,
+"It is for developers who sell a whole building at once.",
+3.08
+],
+[
+"h3",
+0.6,
+"Every level, every apartment and every finish, on one screen.",
+3.55
+],
+[
+"i1",
+1.4,
+"Then there are our AI agents.",
+1.88
+],
+[
+"i2",
+0.7,
+"An agent answers the call,",
+1.96
+],
+[
+"i3",
+0.35,
+"understands the request,",
+1.72
+],
+[
+"i4",
+0.35,
+"checks the calendar,",
+1.46
+],
+[
+"i5",
+0.35,
+"and prepares the reply.",
+1.75
+],
+[
+"i6",
+0.7,
+"Then it waits for your approval.",
+1.83
+],
+[
+"j1",
+1.5,
+"Around these products, we offer six solutions.",
+2.77
+],
+[
+"j2",
+0.7,
+"AI agents, that respond at any hour.",
+2.43
+],
+[
+"j3",
+0.5,
+"Workflow automation, that carries information from one system to the next.",
+4.55
+],
+[
+"j4",
+0.5,
+"3D visualisation, that presents a property before it exists.",
+4.34
+],
+[
+"j5",
+0.5,
+"Software engineering, for the application your business needs.",
+3.53
+],
+[
+"j6",
+0.5,
+"Application management, to keep it reliable.",
+2.93
+],
+[
+"j7",
+0.5,
+"And growth marketing, to bring in the next enquiry.",
+3.06
+],
+[
+"k1",
+1.4,
+"And the work stays visible.",
+1.78
+],
+[
+"k2",
+0.6,
+"One dashboard shows what came in,",
+2.12
+],
+[
+"k3",
+0.3,
+"what was completed,",
+1.49
+],
+[
+"k4",
+0.3,
+"and what is waiting for you.",
+1.8
+],
+[
+"l1",
+1.4,
+"We design for five industries.",
+2.12
+],
+[
+"l2",
+0.6,
+"Real estate development.",
+1.91
+],
+[
+"l3",
+0.5,
+"Property management.",
+1.52
+],
+[
+"l4",
+0.5,
+"Field services.",
+1.46
+],
+[
+"l5",
+0.5,
+"Accounting and advisory.",
+1.93
+],
+[
+"l6",
+0.5,
+"And retail.",
+1.33
+],
+[
+"m1",
+1.4,
+"Here is how that looks on an ordinary day.",
+2.51
+],
+[
+"m2",
+1.0,
+"It is late in the evening, and a pipe is leaking.",
+2.77
+],
+[
+"m3",
+0.5,
+"The customer calls, and the agent answers.",
+2.59
+],
+[
+"m4",
+0.4,
+"It records the address, and finds a free appointment.",
+2.8
+],
+[
+"m5",
+0.6,
+"In the morning, the dispatcher confirms the visit with one tap.",
+3.45
+],
+[
+"n1",
+1.3,
+"A tenant sends a photograph of a broken tap.",
+2.85
+],
+[
+"n2",
+0.5,
+"By the time the property manager opens it, the work order is written.",
+4.05
+],
+[
+"n3",
+0.4,
+"They only have to approve the contractor.",
+2.4
+],
+[
+"o1",
+1.3,
+"An accountant is missing three documents.",
+2.48
+],
+[
+"o2",
+0.5,
+"The system notices, asks the client, and files what arrives.",
+3.68
+],
+[
+"o3",
+0.5,
+"The folder is complete before the review begins.",
+2.82
+],
+[
+"p1",
+1.4,
+"Different industries. One principle.",
+2.27
+],
+[
+"p2",
+0.7,
+"AI prepares.",
+1.46
+],
+[
+"p3",
+0.6,
+"People decide.",
+1.41
+],
+[
+"q1",
+1.5,
+"We work in four stages.",
+1.91
+],
+[
+"q2",
+0.6,
+"We study how you operate,",
+1.85
+],
+[
+"q3",
+0.35,
+"design the system,",
+1.49
+],
+[
+"q4",
+0.35,
+"develop and test it with your team,",
+2.12
+],
+[
+"q5",
+0.35,
+"and keep improving it in daily use.",
+2.22
+],
+[
+"r1",
+1.7,
+"It started at one point on the coast of India.",
+2.66
+],
+[
+"r2",
+0.8,
+"It is made for businesses anywhere in the world.",
+2.74
+],
+[
+"r3",
+0.9,
+"We are at the beginning, and we are building it one product at a time.",
+3.45
+],
+[
+"s1",
+1.6,
+"Untitled.",
+1.28
+],
+[
+"s2",
+0.5,
+"AI that moves your business forward.",
+2.25
+],
+[
+"s3",
+0.9,
+"Made in Vizag, with love.",
+1.88
+]
+]
