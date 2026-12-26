@@ -20,7 +20,7 @@ Static site, no dependencies. Edit, then run `node build.mjs`.
 - `tools/film.mjs`: makes the company video (about 5 minutes). `node tools/film.mjs` draws it again after a change; `node tools/film.mjs stills a1 b2` draws single pictures.
 - `tools/film-scenes.js` (the scenes), `tools/film-kit.js` (drawing helpers), `tools/film.html` (the page that draws them), `tools/world.json` (the globe).
 - `tools/music.py`: makes the background music (`tools/audio/music.mp3`). It is an original piece calculated by this script, with no recordings or samples from others.
-- `tools/story.txt`: the narration, one sentence per line. `tools/voice.py` records it.
+- `tools/story.txt`: the narration, one sentence per line. `tools/voice.py` records it. The voice itself is in `tools/accent.py`, shared with the guided presentation.
 - `src/assets/vizag.js`: the 3D city on the home page, Visakhapatnam (three.js). Its map is in `vizag-1.js` (ground, streets, main buildings) and `vizag-2.js` (the other buildings), made by `tools/vizag.py` from Overture Maps and OpenStreetMap data and public elevation tiles. The data licence requires a credit: it is on the About page and linked from the footer of every page. Most building heights are estimated.
 
 ## Guided presentation

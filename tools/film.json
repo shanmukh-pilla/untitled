@@ -1,55 +1,25 @@
 [
 [
 "a1",
-1.6,
-"It all started at a single point on the map.",
-2.64
+1.5,
+"Untitled.",
+1.18
 ],
 [
 "a2",
-1.1,
-"This is Visakhapatnam.",
-1.78
-],
-[
-"a3",
-0.5,
-"The people who live here call it Vizag.",
-2.19
-],
-[
-"a4",
-1.3,
-"It is a city between the hills and the sea, on the east coast of India.",
-3.92
-],
-[
-"a5",
-1.2,
-"It grew around its port, its shipyard and its steel plant,",
-3.27
-],
-[
-"a6",
-0.25,
-"and it learned to build things and send them out into the world.",
-3.03
-],
-[
-"a7",
-1.5,
-"This is where our story begins.",
-2.04
+1.9,
+"AI that moves your business forward.",
+2.32
 ],
 [
 "b1",
-1.6,
-"Every business runs on conversations.",
-2.51
+2.9,
+"Every business runs on conversation.",
+2.59
 ],
 [
 "b2",
-0.7,
+1.3,
 "A call.",
 0.94
 ],
@@ -57,229 +27,289 @@
 "b3",
 0.45,
 "An email.",
-1.2
+1.02
 ],
 [
 "b4",
 0.45,
 "A question about a price.",
-1.83
+1.85
 ],
 [
 "b5",
 0.45,
 "A plan that needs an answer.",
-1.88
+1.93
 ],
 [
 "b6",
 0.9,
 "Each one is a customer asking for something. And behind each one, there is work to do.",
-4.94
+5.3
 ],
 [
 "c1",
 1.3,
 "Most of that work is still done by hand.",
-2.53
+2.64
 ],
 [
 "c2",
 0.6,
 "Someone reads the message,",
-1.78
+1.93
 ],
 [
 "c3",
 0.3,
 "finds the file,",
-1.41
+1.38
 ],
 [
 "c4",
 0.3,
 "types the same details into a second system,",
-2.69
+2.98
 ],
 [
 "c5",
 0.3,
 "and remembers to follow up.",
-1.88
+1.8
 ],
 [
 "c6",
 1.1,
 "When the day gets busy, requests wait.",
-2.46
+2.61
 ],
 [
 "c7",
 0.5,
 "Quotes go out late.",
-1.59
+1.54
 ],
 [
 "c8",
 0.5,
 "And good people spend their time on repetition.",
-2.66
+2.9
+],
+[
+"t1",
+1.5,
+"For seventy years, we have learned the language of computers.",
+3.71
+],
+[
+"t2",
+1.0,
+"In the nineteen fifties, a computer filled a room, and took its orders from punched cards.",
+5.15
+],
+[
+"t3",
+1.0,
+"In the eighties, it moved to the desk, and we learned to type and to click.",
+4.21
+],
+[
+"t4",
+1.0,
+"In the nineties, the web joined those desks together.",
+3.16
+],
+[
+"t5",
+1.0,
+"Then the phone put a computer in every pocket, and the cloud carried the data.",
+4.94
+],
+[
+"t6",
+1.4,
+"Every step made us faster.",
+1.8
+],
+[
+"t7",
+0.5,
+"But people still carried the work from one screen to the next.",
+3.5
+],
+[
+"t8",
+1.4,
+"Now, the direction is turning.",
+1.99
+],
+[
+"t9",
+0.6,
+"For the first time, computers are learning our language.",
+3.21
+],
+[
+"t10",
+0.9,
+"They can follow a conversation, understand what is needed, and begin the work.",
+4.65
 ],
 [
 "d1",
 1.4,
 "So we asked a simple question.",
-2.01
+2.14
 ],
 [
 "d2",
 0.7,
 "What if the work could move by itself, and people only had to decide?",
-4.1
+4.31
 ],
 [
 "d3",
 1.2,
 "That question became Untitled.",
-2.3
+2.27
 ],
 [
 "e1",
 1.5,
 "Untitled is an AI-native product company.",
-2.93
+3.13
 ],
 [
 "e2",
 0.8,
 "AI is not a feature we add at the end.",
-2.51
+2.74
 ],
 [
 "e3",
 0.5,
 "It is where every product begins.",
-2.17
+2.32
 ],
 [
 "f1",
 1.4,
 "Our vision is a business where AI sits at the centre of the work,",
-3.4
+4.13
 ],
 [
 "f2",
 0.3,
 "and people stay in control of every decision.",
-2.66
+3.21
 ],
 [
 "f3",
 1.4,
 "Our motto is short.",
-1.67
+1.54
 ],
 [
 "f4",
 0.6,
 "AI that moves your business forward.",
-2.25
+2.32
 ],
 [
 "f5",
 1.4,
 "And our ambition is long term.",
-2.17
+2.06
 ],
 [
 "f6",
 0.7,
 "To give every business, of any size,",
-2.27
+2.48
 ],
 [
 "f7",
 0.25,
 "the capability that only the largest organisations have today.",
-3.89
+4.15
 ],
 [
 "g1",
 1.5,
 "So, what do we build?",
-1.57
+1.59
 ],
 [
 "g2",
 0.9,
 "Our first product is HomeCanvas.",
-2.22
+2.3
 ],
 [
 "g3",
 0.6,
 "It turns a flat floor plan into a home you can walk through.",
-3.13
+3.53
 ],
 [
 "g4",
 0.8,
 "It reads the drawing, raises the walls and places the furniture.",
-3.66
+4.02
 ],
 [
 "g5",
 0.8,
 "A buyer can follow the daylight through the rooms,",
-2.51
+2.61
 ],
 [
 "g6",
 0.4,
 "change the floor, choose a wall colour,",
-2.14
+2.25
 ],
 [
 "g7",
 0.4,
 "and stand inside the home before it is built.",
-2.72
+2.9
 ],
 [
 "g8",
 0.8,
 "An early version is available today.",
-2.51
+2.59
 ],
 [
 "h1",
 1.4,
 "Next comes Sales tablet, which is now in planning.",
-3.03
+3.06
 ],
 [
 "h2",
 0.6,
 "It is for developers who sell a whole building at once.",
-3.08
+3.29
 ],
 [
 "h3",
 0.6,
 "Every level, every apartment and every finish, on one screen.",
-3.55
+3.92
 ],
 [
 "i1",
 1.4,
 "Then there are our AI agents.",
-1.88
+2.32
 ],
 [
 "i2",
 0.7,
 "An agent answers the call,",
-1.96
+2.01
 ],
 [
 "i3",
@@ -291,7 +321,7 @@
 "i4",
 0.35,
 "checks the calendar,",
-1.46
+1.44
 ],
 [
 "i5",
@@ -303,85 +333,85 @@
 "i6",
 0.7,
 "Then it waits for your approval.",
-1.83
+2.12
 ],
 [
 "j1",
 1.5,
 "Around these products, we offer six solutions.",
-2.77
+2.93
 ],
 [
 "j2",
 0.7,
 "AI agents, that respond at any hour.",
-2.43
+2.82
 ],
 [
 "j3",
 0.5,
 "Workflow automation, that carries information from one system to the next.",
-4.55
+4.57
 ],
 [
 "j4",
 0.5,
 "3D visualisation, that presents a property before it exists.",
-4.34
+4.36
 ],
 [
 "j5",
 0.5,
 "Software engineering, for the application your business needs.",
-3.53
+3.63
 ],
 [
 "j6",
 0.5,
 "Application management, to keep it reliable.",
-2.93
+3.0
 ],
 [
 "j7",
 0.5,
 "And growth marketing, to bring in the next enquiry.",
-3.06
+3.21
 ],
 [
 "k1",
 1.4,
 "And the work stays visible.",
-1.78
+1.85
 ],
 [
 "k2",
 0.6,
 "One dashboard shows what came in,",
-2.12
+2.14
 ],
 [
 "k3",
 0.3,
 "what was completed,",
-1.49
+1.54
 ],
 [
 "k4",
 0.3,
 "and what is waiting for you.",
-1.8
+1.78
 ],
 [
 "l1",
 1.4,
 "We design for five industries.",
-2.12
+2.19
 ],
 [
 "l2",
 0.6,
 "Real estate development.",
-1.91
+1.99
 ],
 [
 "l3",
@@ -399,43 +429,43 @@
 "l5",
 0.5,
 "Accounting and advisory.",
-1.93
+1.96
 ],
 [
 "l6",
 0.5,
 "And retail.",
-1.33
+1.1
 ],
 [
 "m1",
 1.4,
 "Here is how that looks on an ordinary day.",
-2.51
+2.64
 ],
 [
 "m2",
 1.0,
 "It is late in the evening, and a pipe is leaking.",
-2.77
+3.06
 ],
 [
 "m3",
 0.5,
 "The customer calls, and the agent answers.",
-2.59
+2.85
 ],
 [
 "m4",
 0.4,
 "It records the address, and finds a free appointment.",
-2.8
+3.24
 ],
 [
 "m5",
 0.6,
 "In the morning, the dispatcher confirms the visit with one tap.",
-3.45
+3.79
 ],
 [
 "n1",
@@ -447,114 +477,114 @@
 "n2",
 0.5,
 "By the time the property manager opens it, the work order is written.",
-4.05
+4.39
 ],
 [
 "n3",
 0.4,
 "They only have to approve the contractor.",
-2.4
+2.51
 ],
 [
 "o1",
 1.3,
 "An accountant is missing three documents.",
-2.48
+2.66
 ],
 [
 "o2",
 0.5,
 "The system notices, asks the client, and files what arrives.",
-3.68
+4.02
 ],
 [
 "o3",
 0.5,
 "The folder is complete before the review begins.",
-2.82
+3.03
 ],
 [
 "p1",
 1.4,
 "Different industries. One principle.",
-2.27
+2.43
 ],
 [
 "p2",
 0.7,
 "AI prepares.",
-1.46
+1.38
 ],
 [
 "p3",
 0.6,
 "People decide.",
-1.41
+1.23
 ],
 [
 "q1",
 1.5,
 "We work in four stages.",
-1.91
+1.93
 ],
 [
 "q2",
 0.6,
 "We study how you operate,",
-1.85
+1.78
 ],
 [
 "q3",
 0.35,
 "design the system,",
-1.49
+1.54
 ],
 [
 "q4",
 0.35,
 "develop and test it with your team,",
-2.12
+2.43
 ],
 [
 "q5",
 0.35,
 "and keep improving it in daily use.",
-2.22
+2.35
 ],
 [
 "r1",
 1.7,
-"It started at one point on the coast of India.",
-2.66
+"We are based on the east coast of India.",
+2.56
 ],
 [
 "r2",
 0.8,
-"It is made for businesses anywhere in the world.",
-2.74
+"We are building for businesses anywhere in the world.",
+3.0
 ],
 [
 "r3",
 0.9,
-"We are at the beginning, and we are building it one product at a time.",
-3.45
+"Every era of computing changed how business works. We intend to help build the next one.",
+5.8
 ],
 [
 "s1",
 1.6,
 "Untitled.",
-1.28
+1.18
 ],
 [
 "s2",
-0.5,
+1.8,
 "AI that moves your business forward.",
-2.25
+2.32
 ],
 [
 "s3",
-0.9,
+1.8,
 "Made in Vizag, with love.",
-1.88
+1.96
 ]
 ]
