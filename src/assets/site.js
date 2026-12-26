@@ -25,18 +25,17 @@ const root = document.documentElement;
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const icons = () => JSON.parse($('#glyphs').textContent);
 /* the city on the home page. It looks along the coast; holding the mouse (or a finger) and moving turns it all the way around, and a pinch (or Ctrl and the wheel) zooms. The dark theme shows it at night. The map loads after the page */
-if (hero) { const cv = $('#town'), names = hero.querySelector('.places'), text = hero.querySelector('.say'), small = innerWidth < 700, fingers = new Map(), tags = []; let sharp = Math.min(2, devicePixelRatio), slow = 0, city, seen = false, run = false, x = 0, y = 0, at = 0, last = 0, tx = 0, ty = 0, held = false, foot = 0, gap = 0;
+if (hero) { const cv = $('#town'), text = hero.querySelector('.say'), small = innerWidth < 700, fingers = new Map(); let sharp = Math.min(2, devicePixelRatio), slow = 0, city, seen = false, run = false, x = 0, y = 0, at = 0, last = 0, tx = 0, ty = 0, gap = 0;
   const night = () => { city?.night(isDark()) }; addEventListener('theme', () => { night(); if (still && city) paint() });
   const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.body.append(s) });
-  const label = () => { /* names that would cover one another are left out */ if (held) { const taken = []; tags.forEach((b, i) => { const p = city.places[i], w = (b.wide ||= b.offsetWidth) / 2 + 4, r = [p.sx - w, p.sx + w, p.sy - 36, p.sy + 2]; if (p.on && taken.some(t => r[0] < t[1] && r[1] > t[0] && r[2] < t[3] && r[3] > t[2])) p.on = 0; if (p.on) taken.push(r); b.style.transform = `translate(${p.sx.toFixed(1)}px,${p.sy.toFixed(1)}px) translate(-50%,-100%)`; b.classList.toggle('on', p.on) }) } };
   const heaven = stars(hero.querySelector('.sky'), { still }); let odd = 0;
-  const paint = () => { if (isDark() && (still || ++odd % 2)) heaven.draw(at); city.draw(at, { px: x, py: y, names: held && foot }); if (city.held != held) { held = city.held; foot = text.getBoundingClientRect().bottom - cv.getBoundingClientRect().top + 44; hero.classList.toggle('held', held) } label() };
+  const paint = () => { if (isDark() && (still || ++odd % 2)) heaven.draw(at); city.draw(at, { px: x, py: y }) };
   const fit = () => { if (!cv.clientWidth || !city) return; city.under((text.getBoundingClientRect().bottom - cv.getBoundingClientRect().top) / cv.clientHeight); city.size(cv.clientWidth, cv.clientHeight, sharp); { const b = cv.getBoundingClientRect(), box = [...text.children].map(e => { const r = e.getBoundingClientRect(); return [r.left - b.left, r.top - b.top, r.right - b.left, r.bottom - b.top] }); heaven.size(b.width, b.height, Math.min(2, devicePixelRatio), box, box.at(-1)[3] + 10) } if (still || !run) paint() };
   /* a slower computer gets a coarser picture and fewer small buildings instead of jerky movement */
   const frame = t => { if (!seen) return run = false; const gap = t - last; if (at > 5 && gap < 400) { slow = slow * .95 + (gap > 30 ? .05 : 0); if (slow > .8) { slow = 0; if (sharp > 1) { sharp = Math.max(1, sharp - .5); fit() } else city.less() } } at += Math.min(.05, gap / 1000); last = t; x += (tx - x) * .04; y += (ty - y) * .04; paint(); requestAnimationFrame(frame) };
   const go = () => { if (seen && city && !run && !still) { run = true; requestAnimationFrame(t => { last = t; frame(t) }) } }, zoom = k => { city.zoom(k); if (still) paint() };
   const start = async () => { try { await load(cv.dataset.a); city = vizag(cv, VIZAG, { still, small }); night(); VIZAG = 0 } catch (e) { cv.parentNode.remove(); return }
-    city.places.forEach(p => { const b = document.createElement('span'); b.textContent = p.name; names.append(b); tags.push(b) }); hero.classList.add('ready');
+    hero.classList.add('ready');
     fit(); new ResizeObserver(fit).observe(cv); if (still) city.changed = paint; go(); if (!small) load(cv.dataset.b).then(() => { city.more(VIZAG2); VIZAG2 = 0; if (still) paint() }).catch(() => {}) };
   new IntersectionObserver(e => { seen = e[0].isIntersecting; go() }).observe(cv); start();
   hero.addEventListener('wheel', e => { if (!city || !e.ctrlKey) return; e.preventDefault(); zoom(Math.exp(-Math.max(-60, Math.min(60, e.deltaY * (e.deltaMode == 1 ? 30 : 1))) * .01)) }, { passive: false });
