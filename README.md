@@ -16,7 +16,7 @@ Static site, no dependencies. Edit, then run `node build.mjs`.
 
 - `src/assets/flow.js`: icon scenes in outlines, on the AI agents card and in the company video.
 - `tools/film.html`, `tools/film.mjs`: the company video. `node tools/film.mjs` draws it again after a change.
-- `src/assets/vizag.js`: the 3D city on the home page, Visakhapatnam (three.js). Its map is in `vizag-1.js` (ground, streets, main buildings) and `vizag-2.js` (the other buildings), made by `tools/vizag.py` from Overture Maps and OpenStreetMap data and public elevation tiles. The credit under the picture is required by the data licence. Most building heights are estimated.
+- `src/assets/vizag.js`: the 3D city on the home page, Visakhapatnam (three.js). Its map is in `vizag-1.js` (ground, streets, main buildings) and `vizag-2.js` (the other buildings), made by `tools/vizag.py` from Overture Maps and OpenStreetMap data and public elevation tiles. The data licence requires a credit: it is on the About page and linked from the footer of every page. Most building heights are estimated.
 - `tools/town.js`: the 3D town in the company video.
 
 ## Guided presentation
