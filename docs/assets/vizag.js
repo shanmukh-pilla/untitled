@@ -88,7 +88,7 @@ gl_FragColor=vec4(c,o*e*vA);}` });
 
   /* the camera: what it looks at, from how far, how high (degrees) and from which side */
   let W = 1, H = 1, mode = 'home', auto = 1, spin = 0, idle = 0, from = null, move = 1, eve = 0; const now = { x: 23, z: 12, dist: 25, tilt: 13, a: .3, sink: .27, far: 66, up: 0 };
-  const views = { home: () => ({ x: 23, z: 12, dist: small ? 23 : 25, tilt: 13, a: now.a, sink: small ? .30 : .27, far: 66, up: 0 }), round: () => ({ x: 21, z: 10, dist: small ? 40 : 34, tilt: 24, a: now.a, sink: .06, far: 125, up: 0 }), top: () => ({ x: small ? 2 : -22, z: small ? 0 : -2, dist: 124 / Math.tan(.2618) * Math.max(.80, (small ? .62 : .8) * 1.16 / Math.max(.2, W / H)), tilt: 89.9, a: 0, sink: 0, far: 4000, up: 1 }) };
+  const views = { home: () => ({ x: 23, z: 12, dist: small ? 23 : 25, tilt: 13, a: now.a, sink: small ? .30 : .27, far: 66, up: 0 }), round: () => ({ x: 21, z: 10, dist: small ? 40 : 34, tilt: 24, a: now.a, sink: .06, far: 125, up: 0 }), top: () => ({ x: small ? 2 : -12, z: small ? 0 : -4, dist: 124 / Math.tan(.2618) * Math.max(small ? .8 : .97, (small ? .62 : .8) * 1.16 / Math.max(.2, W / H)), tilt: 89.9, a: 0, sink: 0, far: 4000, up: 1 }) };
   const aim = v => { from = { ...now }; const turn = 6.28318; from.to = { ...now, ...v }; if (v.a != null) { let d = (v.a - now.a) % turn; if (d > turn / 2) d -= turn; if (d < -turn / 2) d += turn; from.to.a = now.a + d } move = still ? 1 : 0; spin = 0; if (still) Object.assign(now, from.to) };
   const eye = V(0, 0, 0), look = V(0, 0, 0), q = V(0, 0, 0), seen = new T.Frustum(), whole = new T.Matrix4();
   const api = { places, get mode() { return mode }, 
