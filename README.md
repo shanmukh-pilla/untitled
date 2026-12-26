@@ -16,7 +16,8 @@ Static site, no dependencies. Edit, then run `node build.mjs`.
 
 - `src/assets/flow.js`: icon scenes in outlines, on the AI agents card and in the company video.
 - `tools/film.html`, `tools/film.mjs`: the company video. `node tools/film.mjs` draws it again after a change.
-- `src/assets/town.js`: the 3D town in outline on the home page and in the video (three.js).
+- `src/assets/vizag.js`: the 3D city on the home page, Visakhapatnam (three.js). Its map is in `vizag-1.js` (ground, streets, main buildings) and `vizag-2.js` (the other buildings), made by `tools/vizag.py` from Overture Maps and OpenStreetMap data and public elevation tiles. The credit under the picture is required by the data licence. Most building heights are estimated.
+- `tools/town.js`: the 3D town in the company video.
 
 ## Guided presentation
 The text of each page is in `src/tour.mjs`. After a change, run `python tools/tour.py <folder with the Kokoro voice model>` to record the changed clips, then `node build.mjs`.
