@@ -14,6 +14,6 @@ export const homecanvas = 'https://test-3dmodel-kappa.vercel.app/';
 export const clients = [
  ['KlarDataLabs', 'klar.svg', 'https://klardatalabs.com/'], ['Brightmere Solutions', 'brightmere.webp', 'https://brightmeresolutions.com/'],
  ['Urzza Charge Tech', 'urzza.webp', 'https://urzzachargetech.com/'], ['PRMIA', 'prmia.webp', 'https://prmia.org/'],
- ['KSR Constructions', 'ksr.webp', 'https://ksrconstructions.in/'], ['Navya Constructions', 'navya.webp', 'https://navyacon.com/'],
+ ['BLP Luxury Projects', 'blp.webp', ''],
  ['Go Online Trainings', 'goonline.webp', 'https://goonlinetrainings.com/'], ['DDS Expo', 'dds.webp', 'https://ddsexpo.in/'],
  ['Caset', 'caset.webp', ''], ['Abhi Medicals', 'abhi.webp', ''], ['Out of the Box EA', 'ootb.webp', '']];
